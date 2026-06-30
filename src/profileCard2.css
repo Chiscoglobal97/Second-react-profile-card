@@ -1,0 +1,101 @@
+.cardContainer{
+    width: 300px;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    /* background-color: red; */
+    border-radius: 32px;
+    border: 0.5px solid white;
+}
+
+.cardWrapper{
+    height: 550px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    background-color:rgb(21, 41, 35);
+    border-radius: 32px;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    padding-bottom: 2rem;
+    
+
+
+}
+
+.imgCon{
+    background-color:white;
+    height:300px ;
+    width: calc(100% - 16px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 32px;
+    border-top-right-radius: 32px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    margin: 8px 8px 0 8px;
+    overflow: hidden;
+}
+
+.cardImg{
+    height: 300px;
+    width: 255px;
+    object-fit: cover;
+}
+
+.titleCon {
+  font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  text-align: left;
+  row-gap: 8px;
+  padding: 8px;
+}
+
+.titleCon h2 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.titleCon p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  color: rgb(183, 193, 188);
+}
+
+.profileStats {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  justify-content: space-evenly;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  color: rgb(183, 193, 188);
+   
+}
+
+.statIcon {
+  font-size: 18px;
+}
+
+.followBtn{
+    padding: 10px 32px; 
+    background-color: rgb(28, 77, 59);
+    color: white;
+    font-size: 16px;
+    border-radius: 15px;
+    border: none;
+}
